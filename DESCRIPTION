@@ -1,0 +1,25 @@
+Package: MetLipData
+Title: Metabolomics and Lipidomics Datasets for Statistics and Data Visualization Training
+Version: 0.0.0.9000
+Authors@R: 
+    person("Ian", "LaCroix", , "ian.lacroix@nih.gov", role = c("aut", "cre"))
+Description: A growing collection of targeted metabolomics and lipidomics 
+    datasets intended for training purposes in statistics and data 
+    visualization. Datasets are provided in analysis ready format and are 
+    accompanied by sample metadata and chemical classifications to 
+    facilitate hands on learning.
+License: CC BY 4.0
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Depends: 
+    R (>= 3.5)
+LazyData: true
+Suggests: 
+    dplyr,
+    ggplot2,
+    tidyr,
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr
+URL: https://doi.org/10.6084/m9.figshare.30418408
