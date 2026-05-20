@@ -5,15 +5,12 @@
 \alias{metabolomics_ontology}
 \title{Metabolite ontology classifications}
 \format{
-A data frame with 243 rows and 6 columns:
+A data frame with 243 rows and 4 columns:
 \describe{
-\item{Full_Compound_Name}{Character. Full compound name.}
-\item{Abrev_Compound_Name}{Character. Abbreviated compound name as it
-appears in the column headers of the metabolomics data frames.}
-\item{Ontology_Classification_1}{Character. Primary biochemical pathway
-classification (e.g. \code{"AA"} for amino acids).}
-\item{Ontology_Classification_2}{Character. Secondary biochemical pathway
-classification.}
+\item{Metabolite}{Character. Metabolite name, matches the \code{Metabolite}
+column in \code{inflammasomeU937}.}
+\item{Pathway}{Character. Biochemical pathway classification
+(e.g. \code{"AA"} for amino acids).}
 \item{Index_order_1}{Numeric. Suggested display order for Dataset 1.}
 \item{Index_order_2}{Numeric. Suggested display order for Dataset 2.}
 }
@@ -25,20 +22,20 @@ classification.}
 metabolomics_ontology
 }
 \description{
-A lookup table mapping compound names to biochemical pathway classifications
-and display ordering indices. Compatible with both
-\code{\link{metabolomics_data_1}} and \code{\link{metabolomics_data_2}}.
+A lookup table mapping metabolite names to biochemical pathway
+classifications and display ordering indices. Compatible with both
+\code{\link{inflammasomeU937}} and \code{\link{metabolomics_data_2}}.
 }
 \examples{
 head(metabolomics_ontology)
 
 # What pathway classes are represented?
-unique(metabolomics_ontology$Ontology_Classification_1)
+unique(metabolomics_ontology$Pathway)
 
-# How many compounds per class?
-table(metabolomics_ontology$Ontology_Classification_1)
+# How many metabolites per pathway?
+table(metabolomics_ontology$Pathway)
 }
 \seealso{
-\code{\link{metabolomics_data_1}}, \code{\link{metabolomics_data_2}}
+\code{\link{inflammasomeU937}}, \code{\link{metabolomics_data_2}}
 }
 \keyword{datasets}

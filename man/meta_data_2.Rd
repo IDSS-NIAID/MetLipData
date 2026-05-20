@@ -9,7 +9,7 @@ A data frame with 40 rows and 4 columns:
 \describe{
 \item{Unique_ID}{Character. Sample identifier. Links to
 \code{metabolomics_data_2}.}
-\item{Replicate}{Numeric. Replicate number (1–5).}
+\item{Replicate}{Numeric. Replicate number (1--5).}
 \item{Treatment}{Character. Treatment condition applied to the sample
 (e.g. \code{"KLA_Priming"}, \code{"Untreated"}).}
 \item{Time_Point}{Character. Time point of sample collection
@@ -25,7 +25,7 @@ meta_data_2
 \description{
 Experimental metadata for the 40 samples in \code{\link{metabolomics_data_2}}.
 Join to the peak area data on \code{Unique_ID}. Note: \code{Time_Point} is
-\code{NA} for Untreated samples in this dataset.
+\code{NA} for Untreated samples in this dataset by design.
 }
 \examples{
 head(meta_data_2)
